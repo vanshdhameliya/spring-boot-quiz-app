@@ -15,17 +15,7 @@ A REST API project built with Spring Boot and PostgreSQL. It allows you to manag
 - **DBeaver** — Used to view and manage the PostgreSQL database tables
 - **Maven** — Used to build the project and manage dependencies
 - **GitHub** — Used to store and version control the project code
-  
-## How to Run
- 
-1. Create a PostgreSQL database named `questiondb`
-2. Update your password in `application.properties`
-3. Run the project:
-```
-mvn spring-boot:run
-```
-Server starts at: `http://localhost:8081`
- 
+   
 ## API Endpoints
  
 ### Questions
